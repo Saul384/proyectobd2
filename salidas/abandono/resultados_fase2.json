@@ -1,0 +1,24 @@
+{
+  "medias_por_clase": {
+    "tasa_rebote": {
+      "Riesgo Bajo": 0.18150000274181366,
+      "Riesgo Medio": 0.33820000290870667,
+      "Riesgo Alto": 0.4952999949455261
+    },
+    "duracion_promedio_sesion": {
+      "Riesgo Bajo": 282.6697998046875,
+      "Riesgo Medio": 227.5756072998047,
+      "Riesgo Alto": 172.68519592285156
+    },
+    "dias_envio": {
+      "Riesgo Bajo": 2.417799949645996,
+      "Riesgo Medio": 3.86299991607666,
+      "Riesgo Alto": 5.371399879455566
+    },
+    "tasa_devoluciones": {
+      "Riesgo Bajo": 0.03350000083446503,
+      "Riesgo Medio": 0.11029999703168869,
+      "Riesgo Alto": 0.18629999458789825
+    }
+  }
+}

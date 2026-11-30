@@ -1,0 +1,8 @@
+﻿figura,titulo,archivo
+Figura A.2.1,Distribución de la variable objetivo (is_fraud),A2_01_distribucion_objetivo.png
+Figura A.2.2,Distribución de variables numéricas por clase (densidad),A2_02_histogramas.png
+Figura A.2.3,Matriz de correlación de Spearman,A2_03_correlaciones.png
+Figura A.2.4,Proporción de clases por variable categórica,A2_04_categoricas.png
+Figura A.2.5,Tasa de fraude por hora del día,A2_05_fraude_por_hora.png
+Figura A.2.6,Tasa de fraude (%) por categoría MCC y hora,A2_06_fraude_mcc_hora.png
+Figura A.2.7,Tasa de fraude por decil de monto y por intentos de PIN,A2_07_fraude_monto_pin.png

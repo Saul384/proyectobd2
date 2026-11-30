@@ -1,0 +1,11 @@
+﻿interaccion,shap_medio_abs
+hora × score_buro,0.03013
+log_monto × hora,0.0271
+log_monto × log_ratio_monto_ingreso,0.0217
+log_monto × score_buro,0.01891
+hora × riesgo_historico,0.01761
+log_monto × intentos_pin,0.01686
+log_ingreso × log_ratio_monto_ingreso,0.01676
+score_buro × log_ratio_monto_ingreso,0.01608
+intentos_pin × score_buro,0.01587
+score_buro × riesgo_historico,0.01547

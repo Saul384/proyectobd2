@@ -1,0 +1,4 @@
+﻿modelo,accuracy,f1_macro,precision_macro,recall_macro,log_loss
+Regresión Logística,0.8607,0.8519,0.8551,0.849,0.3488
+XGBoost,0.8757,0.8682,0.8707,0.8657,0.2959
+Red Neuronal,0.8757,0.8678,0.8715,0.8645,0.2972

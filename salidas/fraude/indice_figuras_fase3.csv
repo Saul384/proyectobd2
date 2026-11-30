@@ -1,0 +1,6 @@
+﻿figura,titulo,archivo
+Figura A.3.1,Curvas de pérdida por época / árbol,A3_01_curvas_entrenamiento.png
+Figura A.3.2,Recall y FPR según el umbral (meta: recall >= 80 % y FPR < 1.5 %),A3_02_umbral_operativo.png
+Figura A.3.3,Curvas Precision-Recall en el conjunto de prueba,A3_03_curvas_pr.png
+Figura A.3.4,Interacciones que explican la brecha no lineal,A3_04_interacciones.png
+Figura A.3.5,Top 15 variables más importantes en XGBoost,A3_05_importancia_xgb.png

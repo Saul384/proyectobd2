@@ -1,0 +1,8 @@
+﻿figura,titulo,archivo
+Figura C.2.1,Distribución de la variable objetivo (nivel_carga),C2_01_distribucion_objetivo.png
+Figura C.2.2,Distribución de variables numéricas por clase (densidad),C2_02_histogramas.png
+Figura C.2.3,Matriz de correlación de Spearman,C2_03_correlaciones.png
+Figura C.2.4,Proporción de clases por variable categórica,C2_04_categoricas.png
+Figura C.2.5,PCA de variables físicas: cargas y biplot por nivel de carga,C2_05_pca_cargas.png
+Figura C.2.6,Sobrecarga crítica por temperatura y consumo por hora/zona,C2_06_carga_temperatura_hora.png
+Figura C.2.7,Distribución del nivel de carga según año de instalación,C2_07_clases_por_antiguedad.png

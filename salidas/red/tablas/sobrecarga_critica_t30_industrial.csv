@@ -1,0 +1,7 @@
+﻿modelo,subconjunto,n,eventos_clase2,recall,precision
+Regresión Logística,T>30 °C e industrial,4839,873,0.4192,0.8243
+Regresión Logística,Todo el conjunto de prueba,90000,4500,0.3596,0.7828
+XGBoost,T>30 °C e industrial,4839,873,0.5143,0.7715
+XGBoost,Todo el conjunto de prueba,90000,4500,0.4493,0.7834
+Red Neuronal,T>30 °C e industrial,4839,873,0.4971,0.7905
+Red Neuronal,Todo el conjunto de prueba,90000,4500,0.436,0.8118

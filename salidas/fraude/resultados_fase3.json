@@ -1,0 +1,128 @@
+{
+  "entrenamiento": {
+    "Regresión Logística": {
+      "iteraciones": 42,
+      "max_iter": 300,
+      "convergio": true,
+      "segundos": 1.4
+    },
+    "XGBoost": {
+      "n_estimators_max": 1000,
+      "learning_rate": 0.05,
+      "mejor_iteracion": 121,
+      "segundos": 7.4
+    },
+    "Red Neuronal": {
+      "epocas_entrenadas": 50,
+      "epoca_optima": 5,
+      "val_loss_optima": 0.2074195295572281,
+      "epoca_divergencia": 5,
+      "arquitectura": "128-64-32 ReLU, Adam lr=0.001, batch 512",
+      "segundos": 189.6
+    }
+  },
+  "A1": {
+    "Regresión Logística": {
+      "cumple": false
+    },
+    "XGBoost": {
+      "cumple": false
+    },
+    "Red Neuronal": {
+      "cumple": false
+    }
+  },
+  "A2": {
+    "metricas": [
+      {
+        "modelo": "Regresión Logística",
+        "pr_auc": 0.2042,
+        "roc_auc": 0.7041
+      },
+      {
+        "modelo": "XGBoost",
+        "pr_auc": 0.22,
+        "roc_auc": 0.7165
+      },
+      {
+        "modelo": "Red Neuronal",
+        "pr_auc": 0.2086,
+        "roc_auc": 0.7067
+      },
+      {
+        "modelo": "RL + interacciones",
+        "pr_auc": 0.2215,
+        "roc_auc": 0.7169
+      }
+    ],
+    "cierre_brecha": 1.0949367088607596,
+    "mcc_riesgo": [
+      "gaming",
+      "restaurantes"
+    ],
+    "umbral_monto_alto": 2605.0930908203136,
+    "top_interacciones": [
+      {
+        "interaccion": "hora × score_buro",
+        "shap_medio_abs": 0.03013000078499317
+      },
+      {
+        "interaccion": "log_monto × hora",
+        "shap_medio_abs": 0.02710000053048134
+      },
+      {
+        "interaccion": "log_monto × log_ratio_monto_ingreso",
+        "shap_medio_abs": 0.021700000390410423
+      },
+      {
+        "interaccion": "log_monto × score_buro",
+        "shap_medio_abs": 0.01891000010073185
+      },
+      {
+        "interaccion": "hora × riesgo_historico",
+        "shap_medio_abs": 0.01761000044643879
+      },
+      {
+        "interaccion": "log_monto × intentos_pin",
+        "shap_medio_abs": 0.016860000789165497
+      },
+      {
+        "interaccion": "log_ingreso × log_ratio_monto_ingreso",
+        "shap_medio_abs": 0.016759999096393585
+      },
+      {
+        "interaccion": "score_buro × log_ratio_monto_ingreso",
+        "shap_medio_abs": 0.01607999950647354
+      },
+      {
+        "interaccion": "intentos_pin × score_buro",
+        "shap_medio_abs": 0.015869999304413795
+      },
+      {
+        "interaccion": "score_buro × riesgo_historico",
+        "shap_medio_abs": 0.015469999983906746
+      }
+    ],
+    "top_importancia": {
+      "intentos_pin": 0.3831,
+      "hora": 0.1114,
+      "log_monto": 0.0635,
+      "log_ratio_monto_ingreso": 0.0322,
+      "score_buro": 0.0293,
+      "riesgo_historico": 0.0237,
+      "monto_faltante": 0.0142,
+      "log_ingreso": 0.0135,
+      "dispositivo_pos_fisico": 0.0127,
+      "segmento_banca_privada": 0.0122
+    }
+  },
+  "A3": {
+    "epocas_entrenadas": 50,
+    "epoca_optima": 5,
+    "val_loss_optima": 0.2074195295572281,
+    "epoca_divergencia": 5,
+    "arquitectura": "128-64-32 ReLU, Adam lr=0.001, batch 512",
+    "segundos": 189.6
+  },
+  "segundos_totales": 212.5
+}

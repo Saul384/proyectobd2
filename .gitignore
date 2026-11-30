@@ -1,0 +1,19 @@
+# Bases de datos originales (pesan > 100 MB, GitHub no las acepta)
+data/
+*.db
+
+# Datos intermedios generados por la fase 1 y bitácoras de consola
+salidas/*/datos_limpios.parquet
+*.log
+
+# Entorno de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Editor / sistema
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

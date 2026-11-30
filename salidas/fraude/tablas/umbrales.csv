@@ -1,0 +1,298 @@
+﻿modelo,umbral,recall,fpr,precision
+Regresión Logística,0.01,0.9987,0.9952,0.0614
+Regresión Logística,0.02,0.9622,0.9031,0.065
+Regresión Logística,0.03,0.8818,0.7248,0.0735
+Regresión Logística,0.04,0.7814,0.5449,0.0855
+Regresión Logística,0.05,0.6883,0.4025,0.1003
+Regresión Logística,0.06,0.5996,0.2977,0.1161
+Regresión Logística,0.07,0.5246,0.224,0.1325
+Regresión Logística,0.08,0.4674,0.1704,0.1517
+Regresión Logística,0.09,0.4133,0.133,0.1685
+Regresión Logística,0.1,0.3732,0.1072,0.185
+Regresión Logística,0.11,0.3394,0.0875,0.2019
+Regresión Logística,0.12,0.3122,0.0723,0.2196
+Regresión Logística,0.13,0.2848,0.0611,0.233
+Regresión Logística,0.14,0.2607,0.0518,0.247
+Regresión Logística,0.15,0.242,0.0447,0.2609
+Regresión Logística,0.16,0.228,0.0391,0.2756
+Regresión Logística,0.17,0.2126,0.0345,0.2868
+Regresión Logística,0.18,0.2009,0.0306,0.3001
+Regresión Logística,0.19,0.1875,0.027,0.3114
+Regresión Logística,0.2,0.1766,0.0238,0.3261
+Regresión Logística,0.21,0.1681,0.0208,0.3446
+Regresión Logística,0.22,0.1599,0.0189,0.356
+Regresión Logística,0.23,0.1518,0.0173,0.3643
+Regresión Logística,0.24,0.1447,0.0157,0.3752
+Regresión Logística,0.25,0.1387,0.0143,0.3878
+Regresión Logística,0.26,0.1329,0.0128,0.4029
+Regresión Logística,0.27,0.124,0.0115,0.4122
+Regresión Logística,0.28,0.1173,0.0104,0.4231
+Regresión Logística,0.29,0.1122,0.0096,0.4334
+Regresión Logística,0.3,0.106,0.0087,0.4431
+Regresión Logística,0.31,0.0986,0.0078,0.4514
+Regresión Logística,0.32,0.0931,0.0069,0.4664
+Regresión Logística,0.33,0.0869,0.0064,0.4701
+Regresión Logística,0.34,0.0819,0.0059,0.4747
+Regresión Logística,0.35,0.0777,0.0053,0.4875
+Regresión Logística,0.36,0.0744,0.0049,0.4964
+Regresión Logística,0.37,0.0695,0.0044,0.5093
+Regresión Logística,0.38,0.0657,0.0039,0.5216
+Regresión Logística,0.39,0.0623,0.0036,0.5301
+Regresión Logística,0.4,0.0583,0.0032,0.5395
+Regresión Logística,0.41,0.0545,0.0029,0.5535
+Regresión Logística,0.42,0.0516,0.0026,0.5624
+Regresión Logística,0.43,0.0485,0.0024,0.5693
+Regresión Logística,0.44,0.0465,0.0022,0.5779
+Regresión Logística,0.45,0.0441,0.002,0.587
+Regresión Logística,0.46,0.0436,0.0018,0.6091
+Regresión Logística,0.47,0.0401,0.0017,0.6105
+Regresión Logística,0.48,0.0368,0.0015,0.6152
+Regresión Logística,0.49,0.0341,0.0013,0.6246
+Regresión Logística,0.5,0.0303,0.0013,0.6073
+Regresión Logística,0.51,0.028,0.0011,0.6135
+Regresión Logística,0.52,0.0249,0.001,0.6171
+Regresión Logística,0.53,0.0236,0.0009,0.6373
+Regresión Logística,0.54,0.0214,0.0008,0.6484
+Regresión Logística,0.55,0.0203,0.0007,0.6512
+Regresión Logística,0.56,0.0185,0.0006,0.6538
+Regresión Logística,0.57,0.0154,0.0006,0.6439
+Regresión Logística,0.58,0.0147,0.0004,0.7043
+Regresión Logística,0.59,0.0138,0.0003,0.7308
+Regresión Logística,0.6,0.0125,0.0003,0.7419
+Regresión Logística,0.61,0.0113,0.0002,0.747
+Regresión Logística,0.62,0.0102,0.0002,0.7671
+Regresión Logística,0.63,0.0093,0.0002,0.7846
+Regresión Logística,0.64,0.0082,0.0001,0.7895
+Regresión Logística,0.65,0.0078,0.0001,0.7963
+Regresión Logística,0.66,0.0073,0.0001,0.8163
+Regresión Logística,0.67,0.0064,0.0001,0.8537
+Regresión Logística,0.68,0.0054,0.0001,0.8571
+Regresión Logística,0.69,0.0047,0.0,0.8667
+Regresión Logística,0.7,0.004,0.0,0.9167
+Regresión Logística,0.71,0.0036,0.0,0.9091
+Regresión Logística,0.72,0.0025,0.0,0.9333
+Regresión Logística,0.73,0.0025,0.0,0.9333
+Regresión Logística,0.74,0.0018,0.0,0.9091
+Regresión Logística,0.75,0.0015,0.0,0.8889
+Regresión Logística,0.76,0.0011,0.0,0.8571
+Regresión Logística,0.77,0.0007,0.0,0.8
+Regresión Logística,0.78,0.0005,0.0,0.75
+Regresión Logística,0.79,0.0005,0.0,1.0
+Regresión Logística,0.8,0.0005,0.0,1.0
+Regresión Logística,0.81,0.0005,0.0,1.0
+Regresión Logística,0.82,0.0005,0.0,1.0
+Regresión Logística,0.83,0.0005,0.0,1.0
+Regresión Logística,0.84,0.0005,0.0,1.0
+Regresión Logística,0.85,0.0004,0.0,1.0
+Regresión Logística,0.86,0.0004,0.0,1.0
+Regresión Logística,0.87,0.0002,0.0,1.0
+Regresión Logística,0.88,0.0002,0.0,1.0
+Regresión Logística,0.89,0.0002,0.0,1.0
+Regresión Logística,0.9,0.0,0.0,0.0
+Regresión Logística,0.91,0.0,0.0,0.0
+Regresión Logística,0.92,0.0,0.0,0.0
+Regresión Logística,0.93,0.0,0.0,0.0
+Regresión Logística,0.94,0.0,0.0,0.0
+Regresión Logística,0.95,0.0,0.0,0.0
+Regresión Logística,0.96,0.0,0.0,0.0
+Regresión Logística,0.97,0.0,0.0,0.0
+Regresión Logística,0.98,0.0,0.0,0.0
+Regresión Logística,0.99,0.0,0.0,0.0
+XGBoost,0.01,1.0,1.0,0.0612
+XGBoost,0.02,0.996,0.9866,0.0618
+XGBoost,0.03,0.8677,0.6852,0.0763
+XGBoost,0.04,0.7493,0.4661,0.0949
+XGBoost,0.05,0.662,0.3443,0.1114
+XGBoost,0.06,0.5899,0.2624,0.1279
+XGBoost,0.07,0.5266,0.2037,0.1443
+XGBoost,0.08,0.4761,0.1616,0.1612
+XGBoost,0.09,0.4338,0.1295,0.1793
+XGBoost,0.1,0.393,0.1061,0.1945
+XGBoost,0.11,0.36,0.088,0.2106
+XGBoost,0.12,0.3353,0.0758,0.2239
+XGBoost,0.13,0.3131,0.0654,0.2378
+XGBoost,0.14,0.2946,0.057,0.2521
+XGBoost,0.15,0.273,0.0501,0.2623
+XGBoost,0.16,0.2567,0.0442,0.2747
+XGBoost,0.17,0.244,0.0393,0.2884
+XGBoost,0.18,0.2274,0.035,0.2977
+XGBoost,0.19,0.2146,0.031,0.3106
+XGBoost,0.2,0.2031,0.0279,0.322
+XGBoost,0.21,0.1922,0.0251,0.3327
+XGBoost,0.22,0.1815,0.0228,0.3421
+XGBoost,0.23,0.1721,0.0205,0.3533
+XGBoost,0.24,0.1657,0.0184,0.3695
+XGBoost,0.25,0.1588,0.0168,0.3819
+XGBoost,0.26,0.1519,0.0153,0.3924
+XGBoost,0.27,0.1472,0.0139,0.4088
+XGBoost,0.28,0.1412,0.0127,0.4205
+XGBoost,0.29,0.1354,0.0116,0.4312
+XGBoost,0.3,0.1291,0.0107,0.4402
+XGBoost,0.31,0.1223,0.01,0.4428
+XGBoost,0.32,0.1171,0.0093,0.4507
+XGBoost,0.33,0.1118,0.0088,0.4543
+XGBoost,0.34,0.1084,0.008,0.4682
+XGBoost,0.35,0.1036,0.0073,0.479
+XGBoost,0.36,0.0978,0.0067,0.4896
+XGBoost,0.37,0.0928,0.0059,0.5054
+XGBoost,0.38,0.0882,0.0054,0.5137
+XGBoost,0.39,0.0844,0.005,0.526
+XGBoost,0.4,0.0801,0.0047,0.5288
+XGBoost,0.41,0.0744,0.0042,0.5332
+XGBoost,0.42,0.0701,0.0039,0.5384
+XGBoost,0.43,0.0664,0.0034,0.5588
+XGBoost,0.44,0.0637,0.0031,0.5707
+XGBoost,0.45,0.0595,0.0029,0.5754
+XGBoost,0.46,0.055,0.0026,0.5782
+XGBoost,0.47,0.0517,0.0024,0.5888
+XGBoost,0.48,0.0496,0.0021,0.6067
+XGBoost,0.49,0.0472,0.0019,0.6205
+XGBoost,0.5,0.0445,0.0017,0.6266
+XGBoost,0.51,0.0423,0.0015,0.6454
+XGBoost,0.52,0.0403,0.0013,0.6627
+XGBoost,0.53,0.0374,0.0012,0.6624
+XGBoost,0.54,0.035,0.0011,0.6725
+XGBoost,0.55,0.0332,0.001,0.688
+XGBoost,0.56,0.0307,0.0008,0.7042
+XGBoost,0.57,0.0294,0.0008,0.7168
+XGBoost,0.58,0.0269,0.0006,0.74
+XGBoost,0.59,0.0254,0.0006,0.7447
+XGBoost,0.6,0.0227,0.0005,0.7396
+XGBoost,0.61,0.0212,0.0005,0.75
+XGBoost,0.62,0.0192,0.0004,0.7571
+XGBoost,0.63,0.0176,0.0004,0.7462
+XGBoost,0.64,0.0165,0.0004,0.7398
+XGBoost,0.65,0.0158,0.0003,0.7632
+XGBoost,0.66,0.0143,0.0003,0.767
+XGBoost,0.67,0.0127,0.0002,0.7778
+XGBoost,0.68,0.0122,0.0002,0.8072
+XGBoost,0.69,0.01,0.0002,0.7971
+XGBoost,0.7,0.0094,0.0001,0.8254
+XGBoost,0.71,0.0085,0.0001,0.8393
+XGBoost,0.72,0.0074,0.0001,0.8542
+XGBoost,0.73,0.006,0.0001,0.8462
+XGBoost,0.74,0.0054,0.0001,0.8571
+XGBoost,0.75,0.0042,0.0001,0.8214
+XGBoost,0.76,0.0033,0.0001,0.7826
+XGBoost,0.77,0.0027,0.0,0.8333
+XGBoost,0.78,0.002,0.0,0.8462
+XGBoost,0.79,0.0018,0.0,0.8333
+XGBoost,0.8,0.0015,0.0,0.8
+XGBoost,0.81,0.0011,0.0,0.75
+XGBoost,0.82,0.0011,0.0,0.8571
+XGBoost,0.83,0.0011,0.0,0.8571
+XGBoost,0.84,0.0009,0.0,0.8333
+XGBoost,0.85,0.0007,0.0,1.0
+XGBoost,0.86,0.0005,0.0,1.0
+XGBoost,0.87,0.0004,0.0,1.0
+XGBoost,0.88,0.0002,0.0,1.0
+XGBoost,0.89,0.0,0.0,0.0
+XGBoost,0.9,0.0,0.0,0.0
+XGBoost,0.91,0.0,0.0,0.0
+XGBoost,0.92,0.0,0.0,0.0
+XGBoost,0.93,0.0,0.0,0.0
+XGBoost,0.94,0.0,0.0,0.0
+XGBoost,0.95,0.0,0.0,0.0
+XGBoost,0.96,0.0,0.0,0.0
+XGBoost,0.97,0.0,0.0,0.0
+XGBoost,0.98,0.0,0.0,0.0
+XGBoost,0.99,0.0,0.0,0.0
+Red Neuronal,0.01,1.0,0.9999,0.0612
+Red Neuronal,0.02,0.9789,0.9453,0.0632
+Red Neuronal,0.03,0.8677,0.7019,0.0746
+Red Neuronal,0.04,0.7497,0.4864,0.0913
+Red Neuronal,0.05,0.6526,0.3518,0.1079
+Red Neuronal,0.06,0.5791,0.2637,0.1252
+Red Neuronal,0.07,0.5123,0.204,0.1407
+Red Neuronal,0.08,0.4623,0.1613,0.1574
+Red Neuronal,0.09,0.4219,0.1297,0.175
+Red Neuronal,0.1,0.3856,0.1071,0.1901
+Red Neuronal,0.11,0.3538,0.0893,0.2054
+Red Neuronal,0.12,0.3242,0.0754,0.219
+Red Neuronal,0.13,0.2982,0.0648,0.2308
+Red Neuronal,0.14,0.2766,0.0559,0.244
+Red Neuronal,0.15,0.2578,0.0486,0.2569
+Red Neuronal,0.16,0.2411,0.0425,0.2701
+Red Neuronal,0.17,0.2274,0.0371,0.2854
+Red Neuronal,0.18,0.2135,0.0328,0.2979
+Red Neuronal,0.19,0.2024,0.0292,0.3114
+Red Neuronal,0.2,0.1906,0.0262,0.3218
+Red Neuronal,0.21,0.1797,0.0236,0.3317
+Red Neuronal,0.22,0.1697,0.0213,0.342
+Red Neuronal,0.23,0.1614,0.0195,0.35
+Red Neuronal,0.24,0.1561,0.0177,0.3656
+Red Neuronal,0.25,0.1496,0.016,0.378
+Red Neuronal,0.26,0.1454,0.0147,0.3926
+Red Neuronal,0.27,0.1378,0.0134,0.4012
+Red Neuronal,0.28,0.1311,0.0123,0.4098
+Red Neuronal,0.29,0.1247,0.0111,0.423
+Red Neuronal,0.3,0.1205,0.0103,0.4323
+Red Neuronal,0.31,0.1135,0.0095,0.4386
+Red Neuronal,0.32,0.1082,0.0087,0.4468
+Red Neuronal,0.33,0.1024,0.008,0.4563
+Red Neuronal,0.34,0.098,0.0074,0.4631
+Red Neuronal,0.35,0.0931,0.0069,0.4685
+Red Neuronal,0.36,0.0886,0.0063,0.4784
+Red Neuronal,0.37,0.0853,0.0057,0.4927
+Red Neuronal,0.38,0.0811,0.0054,0.4967
+Red Neuronal,0.39,0.0779,0.005,0.5047
+Red Neuronal,0.4,0.075,0.0045,0.5182
+Red Neuronal,0.41,0.071,0.0041,0.5305
+Red Neuronal,0.42,0.0668,0.0038,0.5357
+Red Neuronal,0.43,0.0634,0.0035,0.5411
+Red Neuronal,0.44,0.061,0.0032,0.5554
+Red Neuronal,0.45,0.0566,0.003,0.5552
+Red Neuronal,0.46,0.0539,0.0027,0.5679
+Red Neuronal,0.47,0.0512,0.0026,0.5629
+Red Neuronal,0.48,0.0483,0.0023,0.5745
+Red Neuronal,0.49,0.0443,0.0021,0.5768
+Red Neuronal,0.5,0.0428,0.0019,0.596
+Red Neuronal,0.51,0.0398,0.0017,0.6
+Red Neuronal,0.52,0.0368,0.0016,0.5988
+Red Neuronal,0.53,0.0345,0.0014,0.6109
+Red Neuronal,0.54,0.0325,0.0012,0.6303
+Red Neuronal,0.55,0.0305,0.0011,0.634
+Red Neuronal,0.56,0.0283,0.0011,0.6367
+Red Neuronal,0.57,0.0263,0.0009,0.6532
+Red Neuronal,0.58,0.0234,0.0008,0.6582
+Red Neuronal,0.59,0.0214,0.0007,0.6743
+Red Neuronal,0.6,0.02,0.0006,0.6875
+Red Neuronal,0.61,0.0191,0.0005,0.7095
+Red Neuronal,0.62,0.0172,0.0004,0.7308
+Red Neuronal,0.63,0.0162,0.0004,0.7417
+Red Neuronal,0.64,0.0147,0.0003,0.7431
+Red Neuronal,0.65,0.0129,0.0003,0.7474
+Red Neuronal,0.66,0.0103,0.0002,0.7403
+Red Neuronal,0.67,0.0096,0.0002,0.7571
+Red Neuronal,0.68,0.0087,0.0002,0.75
+Red Neuronal,0.69,0.0078,0.0001,0.7818
+Red Neuronal,0.7,0.0073,0.0001,0.8
+Red Neuronal,0.71,0.0064,0.0001,0.7955
+Red Neuronal,0.72,0.006,0.0001,0.7857
+Red Neuronal,0.73,0.006,0.0001,0.825
+Red Neuronal,0.74,0.0058,0.0001,0.8421
+Red Neuronal,0.75,0.0051,0.0001,0.8235
+Red Neuronal,0.76,0.0036,0.0001,0.7692
+Red Neuronal,0.77,0.0033,0.0,0.8182
+Red Neuronal,0.78,0.0029,0.0,0.8
+Red Neuronal,0.79,0.0025,0.0,0.7778
+Red Neuronal,0.8,0.0024,0.0,0.8125
+Red Neuronal,0.81,0.002,0.0,0.7857
+Red Neuronal,0.82,0.0011,0.0,0.75
+Red Neuronal,0.83,0.0009,0.0,0.7143
+Red Neuronal,0.84,0.0009,0.0,0.8333
+Red Neuronal,0.85,0.0005,0.0,0.75
+Red Neuronal,0.86,0.0004,0.0,0.6667
+Red Neuronal,0.87,0.0004,0.0,0.6667
+Red Neuronal,0.88,0.0002,0.0,0.5
+Red Neuronal,0.89,0.0002,0.0,1.0
+Red Neuronal,0.9,0.0,0.0,0.0
+Red Neuronal,0.91,0.0,0.0,0.0
+Red Neuronal,0.92,0.0,0.0,0.0
+Red Neuronal,0.93,0.0,0.0,0.0
+Red Neuronal,0.94,0.0,0.0,0.0
+Red Neuronal,0.95,0.0,0.0,0.0
+Red Neuronal,0.96,0.0,0.0,0.0
+Red Neuronal,0.97,0.0,0.0,0.0
+Red Neuronal,0.98,0.0,0.0,0.0
+Red Neuronal,0.99,0.0,0.0,0.0

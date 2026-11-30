@@ -1,0 +1,333 @@
+{
+  "entrenamiento": {
+    "Regresión Logística": {
+      "iteraciones": 39,
+      "max_iter": 300,
+      "convergio": true,
+      "segundos": 2.6
+    },
+    "XGBoost": {
+      "n_estimators_max": 1000,
+      "learning_rate": 0.05,
+      "mejor_iteracion": 750,
+      "segundos": 77.4
+    },
+    "Red Neuronal": {
+      "epocas_entrenadas": 50,
+      "epoca_optima": 11,
+      "val_loss_optima": 0.3020320236682892,
+      "epoca_divergencia": 11,
+      "arquitectura": "128-64-32 ReLU, Adam lr=0.001, batch 512",
+      "segundos": 230.1
+    }
+  },
+  "metricas": [
+    {
+      "modelo": "Regresión Logística",
+      "accuracy": 0.8607,
+      "f1_macro": 0.8519,
+      "precision_macro": 0.8551,
+      "recall_macro": 0.849,
+      "log_loss": 0.3488
+    },
+    {
+      "modelo": "XGBoost",
+      "accuracy": 0.8757,
+      "f1_macro": 0.8682,
+      "precision_macro": 0.8707,
+      "recall_macro": 0.8657,
+      "log_loss": 0.2959
+    },
+    {
+      "modelo": "Red Neuronal",
+      "accuracy": 0.8757,
+      "f1_macro": 0.8678,
+      "precision_macro": 0.8715,
+      "recall_macro": 0.8645,
+      "log_loss": 0.2972
+    }
+  ],
+  "B1": {
+    "discriminacion": [
+      {
+        "variable": "paginas_promedio",
+        "auc_medio_vs_alto": 0.1427,
+        "poder_medio_vs_alto": 0.7147,
+        "auc_bajo_vs_medio": 0.177,
+        "poder_bajo_vs_medio": 0.646
+      },
+      {
+        "variable": "calificacion_promedio",
+        "auc_medio_vs_alto": 0.2214,
+        "poder_medio_vs_alto": 0.5572,
+        "auc_bajo_vs_medio": 0.2044,
+        "poder_bajo_vs_medio": 0.5913
+      },
+      {
+        "variable": "dias_envio",
+        "auc_medio_vs_alto": 0.7258,
+        "poder_medio_vs_alto": 0.4515,
+        "auc_bajo_vs_medio": 0.8046,
+        "poder_bajo_vs_medio": 0.6092
+      },
+      {
+        "variable": "dias_envio_max",
+        "auc_medio_vs_alto": 0.6982,
+        "poder_medio_vs_alto": 0.3965,
+        "auc_bajo_vs_medio": 0.764,
+        "poder_bajo_vs_medio": 0.528
+      },
+      {
+        "variable": "duracion_promedio_sesion",
+        "auc_medio_vs_alto": 0.3055,
+        "poder_medio_vs_alto": 0.389,
+        "auc_bajo_vs_medio": 0.3267,
+        "poder_bajo_vs_medio": 0.3466
+      },
+      {
+        "variable": "tasa_rebote",
+        "auc_medio_vs_alto": 0.6562,
+        "poder_medio_vs_alto": 0.3124,
+        "auc_bajo_vs_medio": 0.6725,
+        "poder_bajo_vs_medio": 0.3451
+      },
+      {
+        "variable": "ticket_promedio",
+        "auc_medio_vs_alto": 0.4168,
+        "poder_medio_vs_alto": 0.1664,
+        "auc_bajo_vs_medio": 0.4146,
+        "poder_bajo_vs_medio": 0.1708
+      },
+      {
+        "variable": "tasa_devoluciones",
+        "auc_medio_vs_alto": 0.564,
+        "poder_medio_vs_alto": 0.1279,
+        "auc_bajo_vs_medio": 0.5734,
+        "poder_bajo_vs_medio": 0.1467
+      },
+      {
+        "variable": "suscripcion_prime",
+        "auc_medio_vs_alto": 0.4389,
+        "poder_medio_vs_alto": 0.1221,
+        "auc_bajo_vs_medio": 0.3529,
+        "poder_bajo_vs_medio": 0.2941
+      },
+      {
+        "variable": "edad",
+        "auc_medio_vs_alto": 0.4486,
+        "poder_medio_vs_alto": 0.1028,
+        "auc_bajo_vs_medio": 0.4428,
+        "poder_bajo_vs_medio": 0.1144
+      },
+      {
+        "variable": "gasto_total",
+        "auc_medio_vs_alto": 0.4558,
+        "poder_medio_vs_alto": 0.0884,
+        "auc_bajo_vs_medio": 0.4545,
+        "poder_bajo_vs_medio": 0.091
+      },
+      {
+        "variable": "pct_movil",
+        "auc_medio_vs_alto": 0.4972,
+        "poder_medio_vs_alto": 0.0057,
+        "auc_bajo_vs_medio": 0.5019,
+        "poder_bajo_vs_medio": 0.0039
+      },
+      {
+        "variable": "n_sesiones",
+        "auc_medio_vs_alto": 0.5014,
+        "poder_medio_vs_alto": 0.0028,
+        "auc_bajo_vs_medio": 0.5001,
+        "poder_bajo_vs_medio": 0.0001
+      },
+      {
+        "variable": "n_ordenes",
+        "auc_medio_vs_alto": 0.5008,
+        "poder_medio_vs_alto": 0.0016,
+        "auc_bajo_vs_medio": 0.4988,
+        "poder_bajo_vs_medio": 0.0024
+      },
+      {
+        "variable": "sin_sesiones",
+        "auc_medio_vs_alto": 0.4999,
+        "poder_medio_vs_alto": 0.0002,
+        "auc_bajo_vs_medio": 0.5006,
+        "poder_bajo_vs_medio": 0.0011
+      },
+      {
+        "variable": "sin_ordenes",
+        "auc_medio_vs_alto": 0.5001,
+        "poder_medio_vs_alto": 0.0001,
+        "auc_bajo_vs_medio": 0.4999,
+        "poder_bajo_vs_medio": 0.0002
+      }
+    ],
+    "coef_4_vars": {
+      "dias_envio": 0.9124000072479248,
+      "duracion_promedio_sesion": -0.7531999945640564,
+      "tasa_rebote": 0.5426999926567078,
+      "tasa_devoluciones": 0.186599999666214
+    },
+    "auc_4_vars": 0.8110330111407751
+  },
+  "B2": {
+    "varianza_5": 0.5638094544410706,
+    "varianza": [
+      0.20319999754428864,
+      0.14820000529289246,
+      0.08150000125169754,
+      0.06830000132322311,
+      0.06260000169277191,
+      0.062199998646974564,
+      0.05999999865889549,
+      0.05460000038146973,
+      0.05249999836087227,
+      0.05130000039935112,
+      0.04360000044107437,
+      0.039799999445676804,
+      0.03220000118017197,
+      0.03200000151991844,
+      0.005100000184029341,
+      0.002899999963119626
+    ],
+    "f1": [
+      {
+        "modelo": "Regresión Logística",
+        "f1_completo": 0.8519,
+        "f1_5pcs": 0.8132,
+        "degradacion": 0.0387,
+        "degradacion_pct": 0.0455
+      },
+      {
+        "modelo": "XGBoost",
+        "f1_completo": 0.8682,
+        "f1_5pcs": 0.8293,
+        "degradacion": 0.0388,
+        "degradacion_pct": 0.0447
+      }
+    ]
+  },
+  "B3": [
+    {
+      "canal": "desconocido",
+      "tasa_fn": 0.1699,
+      "n_riesgo_alto": 1036,
+      "modelo": "Regresión Logística"
+    },
+    {
+      "canal": "email",
+      "tasa_fn": 0.1732,
+      "n_riesgo_alto": 2748,
+      "modelo": "Regresión Logística"
+    },
+    {
+      "canal": "organico",
+      "tasa_fn": 0.1647,
+      "n_riesgo_alto": 2756,
+      "modelo": "Regresión Logística"
+    },
+    {
+      "canal": "paid_search",
+      "tasa_fn": 0.1672,
+      "n_riesgo_alto": 2727,
+      "modelo": "Regresión Logística"
+    },
+    {
+      "canal": "referido",
+      "tasa_fn": 0.1636,
+      "n_riesgo_alto": 2811,
+      "modelo": "Regresión Logística"
+    },
+    {
+      "canal": "social_ads",
+      "tasa_fn": 0.1315,
+      "n_riesgo_alto": 4898,
+      "modelo": "Regresión Logística"
+    },
+    {
+      "canal": "desconocido",
+      "tasa_fn": 0.1467,
+      "n_riesgo_alto": 1036,
+      "modelo": "XGBoost"
+    },
+    {
+      "canal": "email",
+      "tasa_fn": 0.1536,
+      "n_riesgo_alto": 2748,
+      "modelo": "XGBoost"
+    },
+    {
+      "canal": "organico",
+      "tasa_fn": 0.1462,
+      "n_riesgo_alto": 2756,
+      "modelo": "XGBoost"
+    },
+    {
+      "canal": "paid_search",
+      "tasa_fn": 0.1496,
+      "n_riesgo_alto": 2727,
+      "modelo": "XGBoost"
+    },
+    {
+      "canal": "referido",
+      "tasa_fn": 0.1391,
+      "n_riesgo_alto": 2811,
+      "modelo": "XGBoost"
+    },
+    {
+      "canal": "social_ads",
+      "tasa_fn": 0.1172,
+      "n_riesgo_alto": 4898,
+      "modelo": "XGBoost"
+    },
+    {
+      "canal": "desconocido",
+      "tasa_fn": 0.1477,
+      "n_riesgo_alto": 1036,
+      "modelo": "Red Neuronal"
+    },
+    {
+      "canal": "email",
+      "tasa_fn": 0.1405,
+      "n_riesgo_alto": 2748,
+      "modelo": "Red Neuronal"
+    },
+    {
+      "canal": "organico",
+      "tasa_fn": 0.1451,
+      "n_riesgo_alto": 2756,
+      "modelo": "Red Neuronal"
+    },
+    {
+      "canal": "paid_search",
+      "tasa_fn": 0.1536,
+      "n_riesgo_alto": 2727,
+      "modelo": "Red Neuronal"
+    },
+    {
+      "canal": "referido",
+      "tasa_fn": 0.1405,
+      "n_riesgo_alto": 2811,
+      "modelo": "Red Neuronal"
+    },
+    {
+      "canal": "social_ads",
+      "tasa_fn": 0.1217,
+      "n_riesgo_alto": 4898,
+      "modelo": "Red Neuronal"
+    }
+  ],
+  "top_importancia": {
+    "paginas_promedio": 0.2301,
+    "calificacion_promedio": 0.2283,
+    "dias_envio": 0.0946,
+    "suscripcion_prime": 0.0899,
+    "sin_ordenes": 0.0883,
+    "sin_sesiones": 0.0412,
+    "tasa_rebote": 0.0407,
+    "dias_envio_max": 0.0389,
+    "tasa_devoluciones": 0.0248,
+    "n_ordenes": 0.0225
+  },
+  "segundos_totales": 371.4
+}

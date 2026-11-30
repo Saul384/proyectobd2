@@ -1,0 +1,19 @@
+﻿canal,tasa_fn,n_riesgo_alto,modelo
+desconocido,0.1699,1036,Regresión Logística
+email,0.1732,2748,Regresión Logística
+organico,0.1647,2756,Regresión Logística
+paid_search,0.1672,2727,Regresión Logística
+referido,0.1636,2811,Regresión Logística
+social_ads,0.1315,4898,Regresión Logística
+desconocido,0.1467,1036,XGBoost
+email,0.1536,2748,XGBoost
+organico,0.1462,2756,XGBoost
+paid_search,0.1496,2727,XGBoost
+referido,0.1391,2811,XGBoost
+social_ads,0.1172,4898,XGBoost
+desconocido,0.1477,1036,Red Neuronal
+email,0.1405,2748,Red Neuronal
+organico,0.1451,2756,Red Neuronal
+paid_search,0.1536,2727,Red Neuronal
+referido,0.1405,2811,Red Neuronal
+social_ads,0.1217,4898,Red Neuronal

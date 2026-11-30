@@ -1,0 +1,5 @@
+﻿modelo,pr_auc,roc_auc
+Regresión Logística,0.2042,0.7041
+XGBoost,0.22,0.7165
+Red Neuronal,0.2086,0.7067
+RL + interacciones,0.2215,0.7169

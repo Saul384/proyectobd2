@@ -1,0 +1,159 @@
+{
+  "entrenamiento": {
+    "Regresión Logística": {
+      "iteraciones": 32,
+      "max_iter": 300,
+      "convergio": true,
+      "segundos": 3.1
+    },
+    "XGBoost": {
+      "n_estimators_max": 1000,
+      "learning_rate": 0.05,
+      "mejor_iteracion": 490,
+      "segundos": 42.4
+    },
+    "Red Neuronal": {
+      "epocas_entrenadas": 50,
+      "epoca_optima": 19,
+      "val_loss_optima": 0.3172285854816437,
+      "epoca_divergencia": 19,
+      "arquitectura": "128-64-32 ReLU, Adam lr=0.001, batch 512",
+      "segundos": 226.3
+    }
+  },
+  "metricas": [
+    {
+      "modelo": "Regresión Logística",
+      "accuracy": 0.8495,
+      "f1_macro": 0.6787,
+      "precision_macro": 0.778,
+      "recall_macro": 0.6335,
+      "log_loss": 0.3851
+    },
+    {
+      "modelo": "XGBoost",
+      "accuracy": 0.8708,
+      "f1_macro": 0.7255,
+      "precision_macro": 0.8012,
+      "recall_macro": 0.682,
+      "log_loss": 0.3124
+    },
+    {
+      "modelo": "Red Neuronal",
+      "accuracy": 0.87,
+      "f1_macro": 0.7252,
+      "precision_macro": 0.8079,
+      "recall_macro": 0.6811,
+      "log_loss": 0.3156
+    }
+  ],
+  "C1": [
+    {
+      "modelo": "Regresión Logística",
+      "subconjunto": "T>30 °C e industrial",
+      "n": 4839,
+      "eventos_clase2": 873,
+      "recall": 0.4192,
+      "precision": 0.8243
+    },
+    {
+      "modelo": "Regresión Logística",
+      "subconjunto": "Todo el conjunto de prueba",
+      "n": 90000,
+      "eventos_clase2": 4500,
+      "recall": 0.3596,
+      "precision": 0.7828
+    },
+    {
+      "modelo": "XGBoost",
+      "subconjunto": "T>30 °C e industrial",
+      "n": 4839,
+      "eventos_clase2": 873,
+      "recall": 0.5143,
+      "precision": 0.7715
+    },
+    {
+      "modelo": "XGBoost",
+      "subconjunto": "Todo el conjunto de prueba",
+      "n": 90000,
+      "eventos_clase2": 4500,
+      "recall": 0.4493,
+      "precision": 0.7834
+    },
+    {
+      "modelo": "Red Neuronal",
+      "subconjunto": "T>30 °C e industrial",
+      "n": 4839,
+      "eventos_clase2": 873,
+      "recall": 0.4971,
+      "precision": 0.7905
+    },
+    {
+      "modelo": "Red Neuronal",
+      "subconjunto": "Todo el conjunto de prueba",
+      "n": 90000,
+      "eventos_clase2": 4500,
+      "recall": 0.436,
+      "precision": 0.8118
+    }
+  ],
+  "C3": {
+    "error": [
+      {
+        "modelo": "Regresión Logística",
+        "grupo": "Antes de 2005",
+        "n": 27756,
+        "tasa_error": 0.1481
+      },
+      {
+        "modelo": "Regresión Logística",
+        "grupo": "2005 o posterior",
+        "n": 62244,
+        "tasa_error": 0.1515
+      },
+      {
+        "modelo": "XGBoost",
+        "grupo": "Antes de 2005",
+        "n": 27756,
+        "tasa_error": 0.1283
+      },
+      {
+        "modelo": "XGBoost",
+        "grupo": "2005 o posterior",
+        "n": 62244,
+        "tasa_error": 0.1297
+      },
+      {
+        "modelo": "Red Neuronal",
+        "grupo": "Antes de 2005",
+        "n": 27756,
+        "tasa_error": 0.1298
+      },
+      {
+        "modelo": "Red Neuronal",
+        "grupo": "2005 o posterior",
+        "n": 62244,
+        "tasa_error": 0.1301
+      }
+    ],
+    "frecuencia_clase2": {
+      "antes_2005": 0.04828124135963981,
+      "moderna": 0.050755110319947686
+    },
+    "chi2": 122.94395197981736,
+    "p_valor": 1.4344425465039443e-28
+  },
+  "top_importancia": {
+    "zona_bajio_manufactura": 0.2626,
+    "corriente_a": 0.2326,
+    "zona_norte_industrial": 0.1841,
+    "zona_costa_turistica": 0.0657,
+    "zona_sur_residencial": 0.0641,
+    "zona_centro_urbano": 0.061,
+    "hora_dia": 0.04,
+    "temperatura_c": 0.0385,
+    "factor_potencia": 0.0155,
+    "voltaje_v": 0.0075
+  },
+  "segundos_totales": 281.0
+}

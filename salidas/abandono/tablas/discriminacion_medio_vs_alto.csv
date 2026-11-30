@@ -1,0 +1,17 @@
+﻿variable,auc_medio_vs_alto,poder_medio_vs_alto,auc_bajo_vs_medio,poder_bajo_vs_medio
+paginas_promedio,0.1427,0.7147,0.177,0.646
+calificacion_promedio,0.2214,0.5572,0.2044,0.5913
+dias_envio,0.7258,0.4515,0.8046,0.6092
+dias_envio_max,0.6982,0.3965,0.764,0.528
+duracion_promedio_sesion,0.3055,0.389,0.3267,0.3466
+tasa_rebote,0.6562,0.3124,0.6725,0.3451
+ticket_promedio,0.4168,0.1664,0.4146,0.1708
+tasa_devoluciones,0.564,0.1279,0.5734,0.1467
+suscripcion_prime,0.4389,0.1221,0.3529,0.2941
+edad,0.4486,0.1028,0.4428,0.1144
+gasto_total,0.4558,0.0884,0.4545,0.091
+pct_movil,0.4972,0.0057,0.5019,0.0039
+n_sesiones,0.5014,0.0028,0.5001,0.0001
+n_ordenes,0.5008,0.0016,0.4988,0.0024
+sin_sesiones,0.4999,0.0002,0.5006,0.0011
+sin_ordenes,0.5001,0.0001,0.4999,0.0002

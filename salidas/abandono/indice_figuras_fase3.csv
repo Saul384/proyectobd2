@@ -1,0 +1,7 @@
+﻿figura,titulo,archivo
+Figura B.3.1,Curvas de pérdida por época / árbol,B3_01_curvas_entrenamiento.png
+Figura B.3.2,Matrices de confusión normalizadas (prueba),B3_02_confusion.png
+Figura B.3.3,Top 15 variables más importantes en XGBoost,B3_03_importancia_xgb.png
+Figura B.3.4,Variables que discriminan Riesgo Medio de Riesgo Alto,B3_04_deteccion_temprana.png
+Figura B.3.5,Varianza explicada por PCA y Macro F1 con 5 componentes,B3_05_pca_espacio_latente.png
+Figura B.3.6,Tasa de falsos negativos en Riesgo Alto por canal,B3_06_falsos_negativos_canal.png

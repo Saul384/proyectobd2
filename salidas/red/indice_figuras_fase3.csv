@@ -1,0 +1,6 @@
+﻿figura,titulo,archivo
+Figura C.3.1,Curvas de pérdida por época / árbol,C3_01_curvas_entrenamiento.png
+Figura C.3.2,Matrices de confusión normalizadas (prueba),C3_02_confusion.png
+Figura C.3.3,Top 15 variables más importantes en XGBoost,C3_03_importancia_xgb.png
+Figura C.3.4,"Recall y precisión en Sobrecarga Crítica (T > 30 °C, zonas industriales)",C3_04_sobrecarga_t30_industrial.png
+Figura C.3.5,Error de clasificación y eventos críticos según antigüedad,C3_05_vulnerabilidad_infraestructura.png

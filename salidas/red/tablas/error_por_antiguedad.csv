@@ -1,0 +1,7 @@
+﻿modelo,grupo,n,tasa_error
+Regresión Logística,Antes de 2005,27756,0.1481
+Regresión Logística,2005 o posterior,62244,0.1515
+XGBoost,Antes de 2005,27756,0.1283
+XGBoost,2005 o posterior,62244,0.1297
+Red Neuronal,Antes de 2005,27756,0.1298
+Red Neuronal,2005 o posterior,62244,0.1301
